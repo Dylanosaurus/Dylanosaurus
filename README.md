@@ -15,7 +15,7 @@ Computer Science graduate (B.S. 2024, M.S. 2025, University of Minnesota) based 
 
 | Project | What it does | Built with |
 |---|---|---|
-| [BrickComplete](https://github.com/Dylanosaurus/BrickComplete) | LEGO inventory manager: 20,000+ sets with full part lists; tracks which pieces an incomplete set is missing | Next.js, Firebase, Firestore |
+| [BrickComplete](https://github.com/Dylanosaurus/brickcomplete-app) | LEGO inventory manager: 20,000+ sets with full part lists; tracks which pieces an incomplete set is missing | Next.js, Firebase, Firestore |
 | [LEGO Manual Listing Tool](https://github.com/Dylanosaurus/lego-manual-lister) | Turns phone photos of LEGO manuals into eBay listings, halving listing time; runs on a laptop and serves phones over local Wi-Fi with HTTPS | Node.js, eBay API, image recognition APIs |
 | Carts & Consoles *(in progress)* | Online store for tested retro consoles and games, with a console bundle builder | Astro, Cloudflare, Stripe |
 | [Free Food Club tools](https://github.com/Dylanosaurus/free-food-club-tools) | Read event details from flyers with OCR and turned 14 weeks of campus event data into a heatmap of peak times for free food | Python |
